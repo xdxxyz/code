@@ -7,10 +7,11 @@ class Transaction:
         self.description = description
 
     def create_record(self):
-        # Logic to create a transaction record in the database
+        # Logic to create a new transaction record
         pass
 
     def update_record(self, new_amount=None, new_type=None, new_date=None, new_description=None):
+        # Logic to update the transaction record
         if new_amount is not None:
             self.amount = new_amount
         if new_type is not None:
@@ -19,35 +20,12 @@ class Transaction:
             self.date = new_date
         if new_description is not None:
             self.description = new_description
-        # Logic to update the transaction record in the database
-        pass
 
     def delete_record(self):
-        # Logic to delete the transaction record from the database
+        # Logic to delete the transaction record
         pass
 
     @staticmethod
     def search_records(criteria):
         # Logic to search for transaction records based on criteria
-        # This could involve querying the database
         pass
-
-    @staticmethod
-    def get_all_records():
-        # Logic to retrieve all transaction records from the database
-        pass
-
-    def __str__(self):
-        return f"Transaction({self.record_id}, {self.amount}, {self.transaction_type}, {self.date}, {self.description})"
-
-    def __repr__(self):
-        return self.__str__()
-
-# Example usage
-if __name__ == "__main__":
-    transaction = Transaction("1", 100.0, "income", "2023-10-01", "Salary")
-    transaction.create_record()
-    print(transaction)
-    transaction.update_record(new_amount=150.0)
-    print(transaction)
-    transaction.delete_record()
